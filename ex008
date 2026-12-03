@@ -1,0 +1,6 @@
+# Escreva um programa que leia um valor em metros e o exiba
+# convertido em centimetros e milimetros.
+
+n = float(input('Um valor: '))
+print('A medida de {} convertida em Centimetros equivale á {}'.format(n, n*100))
+print('A medida de {} convertida em Milimetros equivale á {}'.format(n, n*1000))
