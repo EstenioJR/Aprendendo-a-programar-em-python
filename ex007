@@ -1,0 +1,7 @@
+# Desenvolva um programa que leia as duas notas de um aluno, calcule
+# e motre a sua média
+
+n1 = int(input('Digite uma nota'))
+n2 = int(input('Digite outra nota'))
+s = n1 + n2
+print('A média da soma entre {} e {} é {}'.format(n1, n2, s/2))
