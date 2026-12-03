@@ -1,0 +1,25 @@
+# faça um programa que leia um múmero inteiro qualquer
+# e mostre na tela a sua tabuada.
+
+n = int(input('digite um numero inteiro: '))
+m1 = n * 1
+m2 = n * 2
+m3 = n * 3
+m4 = n * 4
+m5 = n * 5
+m6 = n * 6
+m7 = n * 7
+m8 = n * 8
+m9 = n * 9
+m10 = n * 10
+
+print('A multiplicação de {} na tabuada de 1 {} '.format(n, m1))
+print('A multiplicação de {} na tabuada de 2 {} '.format(n, m2))
+print('A multiplicação de {} na tabuada de 3 {} '.format(n, m3))
+print('A multiplicação de {} na tabuada de 4 {} '.format(n, m4))
+print('A multiplicação de {} na tabuada de 5 {} '.format(n, m5))
+print('A multiplicação de {} na tabuada de 6 {} '.format(n, m6))
+print('A multiplicação de {} na tabuada de 7 {} '.format(n, m7))
+print('A multiplicação de {} na tabuada de 8 {} '.format(n, m8))
+print('A multiplicação de {} na tabuada de 9 {} '.format(n, m9))
+print('A multiplicação de {} na tabuada de 10 {} '.format(n, m10))
